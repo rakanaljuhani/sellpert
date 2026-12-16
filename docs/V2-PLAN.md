@@ -271,10 +271,11 @@ supabase/functions/
 
 بهذا تصبح دوال الخادم المنشورة 6 بدل 24.
 
+مثال توضيحي لشكل الوحدة:
+
 <div dir="ltr">
 
 ```ts
-// مثال توضيحي لشكل الوحدة
 interface ChannelModule {
   manifest: {
     code: string
