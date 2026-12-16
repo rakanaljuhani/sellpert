@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # خطة سيلبرت الجديدة: المرحلة الأولى (الأساس)
 
 التاريخ: 2026-12-16. الحالة: **مسودة للمراجعة، ولم يُطبَّق منها شيء.**
@@ -191,6 +193,8 @@
 
 مثال توضيحي لقلب الفحص (ليس ملف تحديث، والشرط 5 والتحقق بخطوتين يُضافان معه):
 
+<div dir="ltr">
+
 ```sql
 select exists (
   select 1
@@ -206,6 +210,8 @@ select exists (
         between c.starts_on and c.access_until
 );
 ```
+
+</div>
 
 اخترت الدوال بدل فتح الجداول لأن السطر الواحد في القاعدة يحمل المبيعات والرسوم معاً. فتح السطر يكشف أكثر من العقد، والدالة تعيد الأعمدة المسموحة فقط.
 
@@ -250,6 +256,8 @@ select exists (
 
 الوحدة لا تكتب في قاعدة البيانات ولا ترى مفاتيح قناة أخرى.
 
+<div dir="ltr">
+
 ```text
 supabase/functions/
   _engine/      المحرك، قائمة القنوات، الشكل الموحد، الاتصال المحمي
@@ -259,7 +267,11 @@ supabase/functions/
   connect/  sync-runner/  webhook/  account/  invitations/  admin/
 ```
 
+</div>
+
 بهذا تصبح دوال الخادم المنشورة 6 بدل 24.
+
+<div dir="ltr">
 
 ```ts
 // مثال توضيحي لشكل الوحدة
@@ -277,6 +289,8 @@ interface ChannelModule {
   normalize(stream: StreamName, page: Page): UnifiedRows
 }
 ```
+
+</div>
 
 أنواع البيانات `StreamName`: الطلبات، الشحنات، المرتجعات، المالية، المنتجات، المخزون، الإعلانات، التقييمات.
 
@@ -637,3 +651,5 @@ Supabase يدعم [مفاتيح وصول محددة بمشروع واحد](https
 - `20261126092428_enforce_remaining_table_boundaries`
 
 </details>
+
+</div>
